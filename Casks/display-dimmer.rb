@@ -1,6 +1,6 @@
 cask "display-dimmer" do
-  version "1.0.2,67"
-  sha256 "430b55e267bccf0cecae4f6378cd399a4da36a6e367c0ec464da938aa2b2606a"
+  version "1.0.3,70"
+  sha256 "c75336f2305846da8e7c02e86ab4067f62aa1a2aefe68c8f36b73c50fe5b6fd8"
 
   url "https://displaydimmer.com/mac/updates/stable/DisplayDimmer-Mac-#{version.csv.first}-#{version.csv.second}.zip"
   name "Display Dimmer"
