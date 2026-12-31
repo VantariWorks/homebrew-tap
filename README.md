@@ -10,7 +10,7 @@ Requires macOS 14 Sonoma or later, Apple silicon or Intel, and [Homebrew](https:
 brew install --cask vantariworks/tap/display-dimmer
 ```
 
-Open **Display Dimmer** from Applications. Homebrew downloads the same signed, notarized app as the [Mac installation guide](https://displaydimmer.com/install-mac) and verifies the archive's SHA-256 checksum.
+Open **Display Dimmer** from Applications. The [website download](https://displaydimmer.com/install-mac) uses a DMG. Homebrew verifies the ZIP archive’s SHA-256 checksum and installs the same signed, notarized app.
 
 Already installed from our website? Keep using the app's built-in updater. If you prefer to switch to Homebrew, quit Display Dimmer and move the existing app out of Applications before installing. Keep your settings and license data in place.
 
